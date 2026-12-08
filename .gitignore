@@ -1,0 +1,16 @@
+# Your own data: never commit client work
+chaching_clock.json
+chaching_clock_error.log
+ChaChing Clock Backups/
+
+# Fonts you drop next to the script (not redistributable)
+*.otf
+*.ttf
+
+# Python and build leftovers
+__pycache__/
+*.pyc
+build/
+dist/
+*.spec
+ChaChingClock.exe
