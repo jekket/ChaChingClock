@@ -2,7 +2,7 @@
 
 A time tracker for freelancers with a Windows 98 look, a pomodoro timer and a money counter that ticks up while you work.
 
-![ChaChing Clock main window](docs/screenshot.png)
+![ChaChing Clock main window](docs/screenshot2.png)
 
 It is one Python file. No packages to install, no account, no internet. Your data stays in a plain JSON file next to the script.
 
